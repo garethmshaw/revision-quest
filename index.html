@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revision Quest</title>
+<meta name="claude:search" content="A revision website organised as game-style levels. Each level has linked videos, rule cards, step-by-step worked examples, try-it questions with instant checking and a three-level worksheet that can be done online or in an exercise book, ending in a boss battle. Answers stay locked behind a parent password. Starts with Year 9 maths and is built so more subjects can be added.">
+<meta name="description" content="Revision levels with videos, worked examples, worksheets and boss battles.">
+<meta name="theme-color" content="#0b6f86">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="app/icon-192.png">
+<link rel="apple-touch-icon" href="app/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app/style.css">
+</head>
+<body>
+<header class="top">
+ <a class="brand" href="#">Revision Quest</a>
+ <span class="sp"></span>
+ <button id="parentBtn" type="button">Parent</button>
+</header>
+<main id="app"><div class="loading">Loading…</div></main>
+<footer class="foot">Revision Quest · Videos from Mr Chambers' Year 9 page (bisphuketmaths.com) · Progress is saved on this device only.</footer>
+
+<dialog id="pdlg">
+ <form id="pform" method="dialog">
+  <h3 id="ptitle">Parent area</h3>
+  <p id="pmsg" class="lede" style="margin:0">Enter the parent password to show answers and mark the questions done in the exercise book.</p>
+  <input id="ppass" type="password" autocomplete="current-password" aria-label="Parent password">
+  <div class="row"><button class="btn" id="pgo" type="submit">Unlock</button><button class="btn2" id="pcancel" type="button">Cancel</button></div>
+  <p id="perr" class="bad" style="margin:8px 0 0"></p>
+ </form>
+</dialog>
+<div class="kp" id="kp" role="group" aria-label="Power keypad"><span>Powers</span></div>
+<div id="confetti" aria-hidden="true"></div>
+
+<script src="app/check.js"></script>
+<script src="app/app.js"></script>
+<script src="content/parent.js"></script>
+<script src="content/catalog.js"></script>
+</body>
+</html>
